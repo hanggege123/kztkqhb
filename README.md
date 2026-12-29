@@ -47,6 +47,7 @@ python3 tools/export_originals.py
 - [万象车架](design/万象车架.md) 记录从父亲的破车架到万象·零式的成长路线。
 - [开路杯](design/开路杯.md) 收录武装障碍赛规则和五道检查门。
 - 美术原图按[人物](art/characters)、[大麦号三形态](art/vehicles)、[公路悬赏令](art/bounties)、[城市](art/cities)、[风格探索与驾驶视角](art/lookdev)分类。
+- [旷野之息风格人物设定](art/characters-botw) 是一组《塞尔达传说：旷野之息》启发的画风参考。原有[人物设定](art/characters)仍保留。其中[叶晴](art/characters-botw/09-叶晴.png)此前没有人设图，这张是按她高空气象测绘员的身份提出的设计稿。
 
 ## 稿件沿革
 
