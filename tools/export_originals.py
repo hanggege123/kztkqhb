@@ -34,6 +34,15 @@ def main():
 
     html = (MAPS / manifest["map_file"]).read_text(encoding="utf-8")
     html = re.sub(r"\n/\* LOCAL-ASSETS \*/.*?/\* END-LOCAL-ASSETS \*/", "", html, count=1, flags=re.S)
+    # 原版单文件地图保留早期赛事文案；现行互动地图已改用稿件沿革中的赛制。
+    html = html.replace(
+        "白帆自由都市主办开路杯。第89天车手本人驾驶参赛，先完成赛道并过线者夺冠。第90天客运考核另算。外国军队不得进城，选手的战车凭封签进入比赛区。",
+        "开路杯由自由都市举办。十九路先跑通跨国通车考核，再进入港区参加正赛。外国军队不得进城，选手的战车凭封签进入比赛区。",
+    )
+    html = html.replace(
+        "抵达白帆港。武装障碍赛按参赛车驾驶舱过线顺序决胜，通车考核仍以班车前轮计时。陆野练了九年的获奖感言，头一句是自家修理厂的地址。",
+        "抵达自由都市，交验八站路单后参加开路杯。终点钟只认班车的前轮。陆野练了九年的获奖感言，头一句是自家修理厂的地址。",
+    )
     for name in manifest["images"]:
         uri = "data:image/png;base64," + base64.b64encode((MAPS / name).read_bytes()).decode("ascii")
         html = html.replace(name, uri)
